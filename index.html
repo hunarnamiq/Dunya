@@ -1,0 +1,731 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Viewport configuration for mobile, tablet, and desktop responsiveness -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8">
+  <title>DUNYA - Full Menu</title>
+
+  <!-- Load Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Load Inter and Playfair Display fonts for refined menu typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
+
+  <style>
+    /* Set Inter as primary font with Playfair Display for editorial headings */
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    }
+    .font-editorial {
+      font-family: 'Playfair Display', Georgia, serif;
+    }
+    /* Smooth scrolling for category jump links */
+    html {
+      scroll-behavior: smooth;
+    }
+  </style>
+</head>
+<body class="bg-stone-50 text-stone-900 antialiased selection:bg-amber-800 selection:text-white">
+
+  <!-- Top Navigation & Category Quick Jump Bar -->
+  <header class="sticky top-0 z-30 bg-stone-950/95 backdrop-blur border-b border-amber-500/20 text-stone-100 shadow-lg">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between py-3 sm:py-4 gap-2">
+        <div class="flex items-center justify-between">
+          <a href="#" class="flex items-center gap-3 group">
+            <span class="inline-flex items-center justify-center w-9 h-9 rounded-lg bg-amber-600 text-white font-editorial font-bold text-lg shadow-inner">
+              D
+            </span>
+            <div>
+              <span class="font-editorial font-bold text-xl tracking-wide text-white group-hover:text-amber-400 transition-colors">DUNYA</span>
+              <span class="block text-[11px] uppercase tracking-widest text-amber-400/90">Complete Menu</span>
+            </div>
+          </a>
+          <span class="sm:hidden text-xs px-2.5 py-1 rounded-full bg-stone-800 text-amber-300 border border-amber-500/30">
+            Items #1 – #56
+          </span>
+        </div>
+
+        <!-- Category Navigation Pills -->
+        <nav aria-label="Menu Categories" class="flex items-center gap-1.5 sm:gap-2 overflow-x-auto pb-1 sm:pb-0 text-xs sm:text-sm">
+          <a href="#wraps-shawarma" class="px-3 py-1.5 rounded-full bg-stone-800 hover:bg-amber-600 text-stone-200 hover:text-white whitespace-nowrap transition-colors">Wraps &amp; Shawarma</a>
+          <a href="#pizzas" class="px-3 py-1.5 rounded-full bg-stone-800 hover:bg-amber-600 text-stone-200 hover:text-white whitespace-nowrap transition-colors">Pizzas</a>
+          <a href="#charcoal-grill" class="px-3 py-1.5 rounded-full bg-stone-800 hover:bg-amber-600 text-stone-200 hover:text-white whitespace-nowrap transition-colors">Charcoal Grill</a>
+          <a href="#family-platters" class="px-3 py-1.5 rounded-full bg-stone-800 hover:bg-amber-600 text-stone-200 hover:text-white whitespace-nowrap transition-colors">Family Platters</a>
+          <a href="#burgers" class="px-3 py-1.5 rounded-full bg-stone-800 hover:bg-amber-600 text-stone-200 hover:text-white whitespace-nowrap transition-colors">Burgers</a>
+          <a href="#kids-menu" class="px-3 py-1.5 rounded-full bg-stone-800 hover:bg-amber-600 text-stone-200 hover:text-white whitespace-nowrap transition-colors">Kids Menu</a>
+          <a href="#sides-extras" class="px-3 py-1.5 rounded-full bg-stone-800 hover:bg-amber-600 text-stone-200 hover:text-white whitespace-nowrap transition-colors">Sides &amp; Extras</a>
+          <a href="#drinks" class="px-3 py-1.5 rounded-full bg-stone-800 hover:bg-amber-600 text-stone-200 hover:text-white whitespace-nowrap transition-colors">Drinks</a>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Banner featuring Turkish Tea / Glass Visual from PDF -->
+  <section class="relative bg-stone-900 text-white overflow-hidden border-b border-stone-200">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-12">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-10 items-center">
+        <div class="lg:col-span-7 space-y-4">
+          <p class="inline-block text-xs font-semibold uppercase tracking-widest text-amber-400 bg-amber-950/60 border border-amber-500/30 px-3 py-1 rounded-full">
+            Dunya Menu &bull; Items 1 to 56
+          </p>
+          <h1 class="font-editorial text-3xl sm:text-5xl font-bold tracking-tight text-white leading-tight">
+            DUNYA Menu
+          </h1>
+          <p class="text-stone-300 text-sm sm:text-base max-w-2xl leading-relaxed">
+            Wraps &amp; Shawarma, Pizzas, Extra Pizza &amp; Toppings, Charcoal Grill, Family Platters, Burgers, Kids Menu, Sides &amp; Extras, and Drinks.
+          </p>
+          <!-- Filter / Search bar for convenience while keeping all items visible -->
+          <div class="pt-2 max-w-md">
+            <label for="menuSearch" class="sr-only">Search menu items</label>
+            <div class="relative">
+              <input
+                id="menuSearch"
+                type="text"
+                placeholder="Filter by dish name, number, or topping..."
+                class="w-full rounded-xl bg-stone-800/90 border border-stone-700 focus:border-amber-500 focus:ring-2 focus:ring-amber-500/30 text-white placeholder-stone-400 px-4 py-2.5 text-sm outline-none transition"
+              >
+              <button
+                id="clearSearch"
+                type="button"
+                class="hidden absolute right-2.5 top-1/2 -translate-y-1/2 text-xs px-2.5 py-1 rounded-lg bg-stone-700 hover:bg-stone-600 text-stone-200 transition"
+              >
+                Clear
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Feature Image Card (Tea Glass from PDF) -->
+        <div class="lg:col-span-5">
+          <div class="bg-stone-800/80 border border-stone-700/80 rounded-2xl p-3 sm:p-4 shadow-2xl flex items-center gap-4">
+            <img
+              src="https://placehold.co/240x240/7c2d12/fef3c7?text=Tea+Glass"
+              onerror="this.onerror=null;this.src='https://placehold.co/240x240/44403c/ffffff?text=DUNYA';"
+              alt="Traditional glass of tea on patterned saucer with spoon"
+              class="w-24 h-24 sm:w-28 sm:h-28 rounded-xl object-cover shrink-0 border border-amber-500/30"
+            >
+            <div class="space-y-1">
+              <span class="text-xs uppercase tracking-wider text-amber-400 font-semibold">Featured on Menu</span>
+              <h2 class="font-editorial text-lg sm:text-xl font-semibold text-white">Traditional Tea</h2>
+              <p class="text-xs sm:text-sm text-stone-300">Item #55 &bull; Tea &mdash; <span class="text-amber-300 font-semibold">£1.50</span></p>
+              <p class="text-xs text-stone-400">Also available: Diet Coke, FANTA, Can of Fizzy Drink (£1.50)</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Main Menu Content -->
+  <main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-12 space-y-12">
+
+    <!-- Status message when search yields no matches -->
+    <div id="noResultsBox" class="hidden rounded-2xl bg-amber-50 border border-amber-200 p-6 text-center">
+      <p class="font-semibold text-amber-950">No menu items matched your filter.</p>
+      <p class="text-sm text-amber-800 mt-1">Click Clear to show all 56 menu items again.</p>
+    </div>
+
+    <!-- 1. WRAPS & SHAWARMA -->
+    <section id="wraps-shawarma" class="menu-section scroll-mt-24 bg-white rounded-2xl border border-stone-200/90 shadow-sm overflow-hidden">
+      <div class="bg-stone-900 text-white px-5 sm:px-7 py-4 sm:py-5 flex flex-wrap items-center justify-between gap-2">
+        <div>
+          <h2 class="font-editorial text-2xl sm:text-3xl font-bold tracking-tight">WRAPS &amp; SHAWARMA</h2>
+          <p class="text-xs sm:text-sm text-stone-300 mt-1">All wraps include fresh salad and sauce of your choice.</p>
+        </div>
+        <span class="text-xs font-medium uppercase tracking-wider px-3 py-1 rounded-full bg-amber-500/20 text-amber-300 border border-amber-400/30">
+          #16 – #24
+        </span>
+      </div>
+
+      <div class="p-5 sm:p-7 space-y-6">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+          <!-- 16 -->
+          <div class="menu-item flex items-baseline justify-between gap-4 p-3.5 rounded-xl bg-stone-50/80 hover:bg-amber-50/50 border border-stone-100 transition">
+            <span class="font-medium text-stone-900"><strong class="text-amber-800 font-semibold">16.</strong> Falafel Wrap</span>
+            <span class="font-semibold text-stone-900 whitespace-nowrap">£5.50</span>
+          </div>
+          <!-- 17 -->
+          <div class="menu-item flex items-baseline justify-between gap-4 p-3.5 rounded-xl bg-stone-50/80 hover:bg-amber-50/50 border border-stone-100 transition">
+            <span class="font-medium text-stone-900"><strong class="text-amber-800 font-semibold">17.</strong> Chicken Shish Wrap</span>
+            <span class="font-semibold text-stone-900 whitespace-nowrap">£6</span>
+          </div>
+          <!-- 18 -->
+          <div class="menu-item flex items-baseline justify-between gap-4 p-3.5 rounded-xl bg-stone-50/80 hover:bg-amber-50/50 border border-stone-100 transition">
+            <span class="font-medium text-stone-900"><strong class="text-amber-800 font-semibold">18.</strong> Kofta Kebab Wrap</span>
+            <span class="font-semibold text-stone-900 whitespace-nowrap">£7.50</span>
+          </div>
+          <!-- 19 -->
+          <div class="menu-item flex items-baseline justify-between gap-4 p-3.5 rounded-xl bg-stone-50/80 hover:bg-amber-50/50 border border-stone-100 transition">
+            <span class="font-medium text-stone-900"><strong class="text-amber-800 font-semibold">19.</strong> Doner Wrap</span>
+            <span class="font-semibold text-stone-900 whitespace-nowrap">£5.50</span>
+          </div>
+          <!-- 20 -->
+          <div class="menu-item flex items-baseline justify-between gap-4 p-3.5 rounded-xl bg-stone-50/80 hover:bg-amber-50/50 border border-stone-100 transition">
+            <span class="font-medium text-stone-900"><strong class="text-amber-800 font-semibold">20.</strong> Doner Meat &amp; Chips</span>
+            <span class="font-semibold text-stone-900 whitespace-nowrap">£8.50</span>
+          </div>
+          <!-- 21 -->
+          <div class="menu-item flex items-baseline justify-between gap-4 p-3.5 rounded-xl bg-stone-50/80 hover:bg-amber-50/50 border border-stone-100 transition">
+            <span class="font-medium text-stone-900"><strong class="text-amber-800 font-semibold">21.</strong> Chicken Shawarma Wrap</span>
+            <span class="font-semibold text-stone-900 whitespace-nowrap">£6</span>
+          </div>
+          <!-- 22 -->
+          <div class="menu-item flex items-baseline justify-between gap-4 p-3.5 rounded-xl bg-stone-50/80 hover:bg-amber-50/50 border border-stone-100 transition">
+            <span class="font-medium text-stone-900"><strong class="text-amber-800 font-semibold">22.</strong> Chicken Shawarma &amp; Chips</span>
+            <span class="font-semibold text-stone-900 whitespace-nowrap">£8.50</span>
+          </div>
+          <!-- 23 -->
+          <div class="menu-item flex items-baseline justify-between gap-4 p-3.5 rounded-xl bg-stone-50/80 hover:bg-amber-50/50 border border-stone-100 transition">
+            <span class="font-medium text-stone-900"><strong class="text-amber-800 font-semibold">23.</strong> Chicken Kofta Wrap</span>
+            <span class="font-semibold text-stone-900 whitespace-nowrap">£6.50</span>
+          </div>
+          <!-- 24 -->
+          <div class="menu-item flex items-baseline justify-between gap-4 p-3.5 rounded-xl bg-stone-50/80 hover:bg-amber-50/50 border border-stone-100 transition md:col-span-2">
+            <span class="font-medium text-stone-900"><strong class="text-amber-800 font-semibold">24.</strong> Mixed Shawarma &amp; Chips</span>
+            <span class="font-semibold text-stone-900 whitespace-nowrap">£9.50</span>
+          </div>
+        </div>
+
+        <!-- Meat & Chips Note -->
+        <div class="menu-item rounded-xl bg-amber-50/80 border border-amber-200/80 p-4 text-xs sm:text-sm text-stone-800 leading-relaxed">
+          <strong class="text-amber-950 font-semibold">Meat &amp; Chips plates:</strong> Doner Meat &amp; Chips, Chicken Shawarma &amp; Chips and Mixed Shawarma &amp; Chips are served on a plate (no wrap), with chips, fresh salad and sauce of your choice. No drink included.
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. PIZZAS, EXTRA PIZZA & TOPPINGS -->
+    <section id="pizzas" class="menu-section scroll-mt-24 bg-white rounded-2xl border border-stone-200/90 shadow-sm overflow-hidden">
+      <div class="bg-stone-900 text-white px-5 sm:px-7 py-4 sm:py-5 flex flex-wrap items-center justify-between gap-2">
+        <div>
+          <h2 class="font-editorial text-2xl sm:text-3xl font-bold tracking-tight">PIZZAS</h2>
+          <p class="text-xs sm:text-sm text-amber-300 mt-1">10-inch/12-inch Prices shown in order</p>
+        </div>
+        <span class="text-xs font-medium uppercase tracking-wider px-3 py-1 rounded-full bg-amber-500/20 text-amber-300 border border-amber-400/30">
+          #1 – #15 &amp; Toppings
+        </span>
+      </div>
+
+      <div class="p-5 sm:p-7 space-y-8">
+        <!-- Main Pizzas #1 - #8 -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+          <!-- 1 -->
+          <div class="menu-item p-4 rounded-xl bg-stone-50/80 border border-stone-100 flex flex-col justify-between gap-2">
+            <div class="flex items-baseline justify-between gap-3">
+              <h3 class="font-semibold text-stone-900"><span class="text-amber-800">1.</span> Margherita</h3>
+              <span class="font-semibold text-stone-900 whitespace-nowrap text-sm">£8.50/£10.50</span>
+            </div>
+            <p class="text-xs sm:text-sm text-stone-600">Tomato base, mozzarella.</p>
+          </div>
+
+          <!-- 2 -->
+          <div class="menu-item p-4 rounded-xl bg-stone-50/80 border border-stone-100 flex flex-col justify-between gap-2">
+            <div class="flex items-baseline justify-between gap-3">
+              <h3 class="font-semibold text-stone-900"><span class="text-amber-800">2.</span> DUNYA Signature</h3>
+              <span class="font-semibold text-stone-900 whitespace-nowrap text-sm">£9.50/£11.50</span>
+            </div>
+            <p class="text-xs sm:text-sm text-stone-600">Tomato base, mozzarella, mixed shawarma, mixed peppers, mushrooms, sweetcorn.</p>
+          </div>
+
+          <!-- 3 -->
+          <div class="menu-item p-4 rounded-xl bg-stone-50/80 border border-stone-100 flex flex-col justify-between gap-2">
+            <div class="flex items-baseline justify-between gap-3">
+              <h3 class="font-semibold text-stone-900"><span class="text-amber-800">3.</span> BBQ Pizza</h3>
+              <span class="font-semibold text-stone-900 whitespace-nowrap text-sm">£9.50/£11.50</span>
+            </div>
+            <p class="text-xs sm:text-sm text-stone-600">BBQ base, mozzarella, chicken, onion.</p>
+          </div>
+
+          <!-- 4 -->
+          <div class="menu-item p-4 rounded-xl bg-stone-50/80 border border-stone-100 flex flex-col justify-between gap-2">
+            <div class="flex items-baseline justify-between gap-3">
+              <h3 class="font-semibold text-stone-900"><span class="text-amber-800">4.</span> Greek Pizza</h3>
+              <span class="font-semibold text-stone-900 whitespace-nowrap text-sm">£9.50 /£11.50</span>
+            </div>
+            <p class="text-xs sm:text-sm text-stone-600">Tomato base, mozzarella, feta cheese, aubergine, black olives.</p>
+          </div>
+
+          <!-- 5 -->
+          <div class="menu-item p-4 rounded-xl bg-stone-50/80 border border-stone-100 flex flex-col justify-between gap-2">
+            <div class="flex items-baseline justify-between gap-3">
+              <h3 class="font-semibold text-stone-900"><span class="text-amber-800">5.</span> Pepperoni Special</h3>
+              <span class="font-semibold text-stone-900 whitespace-nowrap text-sm">9.50 /£11.50</span>
+            </div>
+            <p class="text-xs sm:text-sm text-stone-600">Tomato base, mozzarella, pepperoni, green chilli.</p>
+          </div>
+
+          <!-- 6 -->
+          <div class="menu-item p-4 rounded-xl bg-stone-50/80 border border-stone-100 flex flex-col justify-between gap-2">
+            <div class="flex items-baseline justify-between gap-3">
+              <h3 class="font-semibold text-stone-900"><span class="text-amber-800">6.</span> Colombian Pizza</h3>
+              <span class="font-semibold text-stone-900 whitespace-nowrap text-sm">£9.50/£11.50</span>
+            </div>
+            <p class="text-xs sm:text-sm text-stone-600">Tomato base, mozzarella, chicken, jalapeños, peppers, black olives.</p>
+          </div>
+
+          <!-- 7 -->
+          <div class="menu-item p-4 rounded-xl bg-stone-50/80 border border-stone-100 flex flex-col justify-between gap-2">
+            <div class="flex items-baseline justify-between gap-3">
+              <h3 class="font-semibold text-stone-900"><span class="text-amber-800">7.</span> Chicken Tikka</h3>
+              <span class="font-semibold text-stone-900 whitespace-nowrap text-sm">£9.50 /£11.50</span>
+            </div>
+            <p class="text-xs sm:text-sm text-stone-600">Tomato base, mozzarella, chicken tikka, mixed peppers, sweetcorn.</p>
+          </div>
+
+          <!-- 8 -->
+          <div class="menu-item p-4 rounded-xl bg-stone-50/80 border border-stone-100 flex flex-col justify-between gap-2">
+            <div class="flex items-baseline justify-between gap-3">
+              <h3 class="font-semibold text-stone-900"><span class="text-amber-800">8.</span> Hawaiian</h3>
+              <span class="font-semibold text-stone-900 whitespace-nowrap text-sm">£9.50/£11.50</span>
+            </div>
+            <p class="text-xs sm:text-sm text-stone-600">Tomato base, mozzarella, ham, pineapple.</p>
+          </div>
+        </div>
+
+        <!-- EXTRA PIZZA Subsection -->
+        <div class="pt-4 border-t border-stone-200 space-y-4">
+          <div class="flex flex-wrap items-baseline justify-between gap-2">
+            <h3 class="font-editorial text-xl sm:text-2xl font-bold text-stone-900">EXTRA PIZZA</h3>
+            <span class="text-xs sm:text-sm text-stone-500 italic">10-inch/12-inch unless stated</span>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+            <!-- 9 -->
+            <div class="menu-item p-4 rounded-xl bg-stone-50/80 border border-stone-100 flex flex-col justify-between gap-2">
+              <div class="flex items-baseline justify-between gap-3">
+                <h4 class="font-semibold text-stone-900"><span class="text-amber-800">9.</span> Tonno e Cipolla</h4>
+                <span class="font-semibold text-stone-900 whitespace-nowrap text-sm">£9.50/£11.50</span>
+              </div>
+              <p class="text-xs sm:text-sm text-stone-600">Tomato base, mozzarella, tuna, onion.</p>
+            </div>
+
+            <!-- 10 -->
+            <div class="menu-item p-4 rounded-xl bg-stone-50/80 border border-stone-100 flex flex-col justify-between gap-2">
+              <div class="flex items-baseline justify-between gap-3">
+                <h4 class="font-semibold text-stone-900"><span class="text-amber-800">10.</span> Doner Pizza</h4>
+                <span class="font-semibold text-stone-900 whitespace-nowrap text-sm">£9.50 /£11.50</span>
+              </div>
+              <p class="text-xs sm:text-sm text-stone-600">Tomato base, mozzarella, doner kebab, mixed peppers, onion.</p>
+            </div>
+
+            <!-- 11 -->
+            <div class="menu-item p-4 rounded-xl bg-stone-50/80 border border-stone-100 flex flex-col justify-between gap-2">
+              <div class="flex items-baseline justify-between gap-3">
+                <h4 class="font-semibold text-stone-900"><span class="text-amber-800">11.</span> Meat Feast</h4>
+                <span class="font-semibold text-stone-900 whitespace-nowrap text-sm">£10/ £12</span>
+              </div>
+              <p class="text-xs sm:text-sm text-stone-600">Tomato base, mozzarella, peppers, chicken, lamb, pepperoni.</p>
+            </div>
+
+            <!-- 12 -->
+            <div class="menu-item p-4 rounded-xl bg-stone-50/80 border border-stone-100 flex flex-col justify-between gap-2">
+              <div class="flex items-baseline justify-between gap-3">
+                <h4 class="font-semibold text-stone-900"><span class="text-amber-800">12.</span> Choose Your Own</h4>
+                <span class="font-semibold text-stone-900 whitespace-nowrap text-sm">£10/£12</span>
+              </div>
+              <p class="text-xs sm:text-sm text-stone-600">Choose any five toppings, included in the price.</p>
+            </div>
+
+            <!-- 13 -->
+            <div class="menu-item p-4 rounded-xl bg-stone-50/80 border border-stone-100 flex flex-col justify-between gap-2">
+              <div class="flex items-baseline justify-between gap-3">
+                <h4 class="font-semibold text-stone-900"><span class="text-amber-800">13.</span> Quattro Formaggi</h4>
+                <span class="font-semibold text-stone-900 whitespace-nowrap text-sm">10/£12</span>
+              </div>
+              <p class="text-xs sm:text-sm text-stone-600">Garlic base, mozzarella, Gorgonzola, Fontina, Parmesan.</p>
+            </div>
+
+            <!-- 14 -->
+            <div class="menu-item p-4 rounded-xl bg-stone-50/80 border border-stone-100 flex flex-col justify-between gap-2">
+              <div class="flex items-baseline justify-between gap-3">
+                <h4 class="font-semibold text-stone-900"><span class="text-amber-800">14.</span> Vegetarian</h4>
+                <span class="font-semibold text-stone-900 whitespace-nowrap text-sm">£9/£11</span>
+              </div>
+              <p class="text-xs sm:text-sm text-stone-600">Tomato base, mozzarella, mixed peppers, mushrooms, black olives.</p>
+            </div>
+
+            <!-- 15 -->
+            <div class="menu-item p-4 rounded-xl bg-stone-50/80 border border-stone-100 flex flex-col justify-between gap-2 md:col-span-2">
+              <div class="flex items-baseline justify-between gap-3">
+                <h4 class="font-semibold text-stone-900"><span class="text-amber-800">15.</span> Family Pizza (16-inch)</h4>
+                <span class="font-semibold text-stone-900 whitespace-nowrap text-sm">£16</span>
+              </div>
+              <p class="text-xs sm:text-sm text-stone-600">Choose any four toppings, included in the price.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- TOPPINGS Subsection -->
+        <div class="menu-item rounded-xl bg-stone-100/90 border border-stone-200 p-4 sm:p-5 space-y-2">
+          <h3 class="font-editorial text-lg sm:text-xl font-bold text-stone-900 uppercase tracking-wide">TOPPINGS</h3>
+          <p class="text-xs sm:text-sm text-stone-700">
+            Extra cheese, chicken, pepperoni, mushrooms, peppers, onions or jalapeños.
+          </p>
+          <p class="text-xs sm:text-sm font-semibold text-amber-900">
+            Per extra topping: 10-inch £1 &nbsp;|&nbsp; 12-inch £1.50 &nbsp;|&nbsp; 16-inch Family Pizza £2.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. CHARCOAL GRILL -->
+    <section id="charcoal-grill" class="menu-section scroll-mt-24 bg-white rounded-2xl border border-stone-200/90 shadow-sm overflow-hidden">
+      <div class="bg-stone-900 text-white px-5 sm:px-7 py-4 sm:py-5 flex flex-wrap items-center justify-between gap-2">
+        <div>
+          <h2 class="font-editorial text-2xl sm:text-3xl font-bold tracking-tight">CHARCOAL GRILL</h2>
+          <p class="text-xs sm:text-sm text-stone-300 mt-1">All charcoal grill dishes include fresh salad and your choice of chips OR rice.</p>
+        </div>
+        <span class="text-xs font-medium uppercase tracking-wider px-3 py-1 rounded-full bg-amber-500/20 text-amber-300 border border-amber-400/30">
+          #25 – #33
+        </span>
+      </div>
+
+      <div class="p-5 sm:p-7">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+          <!-- 25 -->
+          <div class="menu-item p-4 rounded-xl bg-stone-50/80 border border-stone-100 flex items-baseline justify-between gap-4">
+            <div>
+              <h3 class="font-semibold text-stone-900"><span class="text-amber-800">25.</span> Chicken Shish</h3>
+              <p class="text-xs sm:text-sm text-stone-600">2 skewers</p>
+            </div>
+            <span class="font-semibold text-stone-900 whitespace-nowrap">£13.90</span>
+          </div>
+
+          <!-- 26 -->
+          <div class="menu-item p-4 rounded-xl bg-stone-50/80 border border-stone-100 flex items-baseline justify-between gap-4">
+            <div>
+              <h3 class="font-semibold text-stone-900"><span class="text-amber-800">26.</span> Lamb Shish</h3>
+              <p class="text-xs sm:text-sm text-stone-600">2 skewers</p>
+            </div>
+            <span class="font-semibold text-stone-900 whitespace-nowrap">£15.90</span>
+          </div>
+
+          <!-- 27 -->
+          <div class="menu-item p-4 rounded-xl bg-stone-50/80 border border-stone-100 flex items-baseline justify-between gap-4">
+            <div>
+              <h3 class="font-semibold text-stone-900"><span class="text-amber-800">27.</span> Kofta Kebab</h3>
+              <p class="text-xs sm:text-sm text-stone-600">2 skewers</p>
+            </div>
+            <span class="font-semibold text-stone-900 whitespace-nowrap">£15.90</span>
+          </div>
+
+          <!-- 28 -->
+          <div class="menu-item p-4 rounded-xl bg-stone-50/80 border border-stone-100 flex items-baseline justify-between gap-4">
+            <div>
+              <h3 class="font-semibold text-stone-900"><span class="text-amber-800">28.</span> Adana Kebab</h3>
+              <p class="text-xs sm:text-sm text-stone-600">2 skewers</p>
+            </div>
+            <span class="font-semibold text-stone-900 whitespace-nowrap">17.90</span>
+          </div>
+
+          <!-- 29 -->
+          <div class="menu-item p-4 rounded-xl bg-stone-50/80 border border-stone-100 flex items-baseline justify-between gap-4">
+            <div>
+              <h3 class="font-semibold text-stone-900"><span class="text-amber-800">29.</span> Lamb Chops</h3>
+              <p class="text-xs sm:text-sm text-stone-600">4 pieces</p>
+            </div>
+            <span class="font-semibold text-stone-900 whitespace-nowrap">£16.90</span>
+          </div>
+
+          <!-- 30 -->
+          <div class="menu-item p-4 rounded-xl bg-stone-50/80 border border-stone-100 flex items-baseline justify-between gap-4">
+            <div>
+              <h3 class="font-semibold text-stone-900"><span class="text-amber-800">30.</span> Lamb Ribs</h3>
+              <p class="text-xs sm:text-sm text-stone-600">5 pieces</p>
+            </div>
+            <span class="font-semibold text-stone-900 whitespace-nowrap">£11.90</span>
+          </div>
+
+          <!-- 31 -->
+          <div class="menu-item p-4 rounded-xl bg-stone-50/80 border border-stone-100 flex items-baseline justify-between gap-4">
+            <div>
+              <h3 class="font-semibold text-stone-900"><span class="text-amber-800">31.</span> Chicken Wings</h3>
+              <p class="text-xs sm:text-sm text-stone-600">8 pieces</p>
+            </div>
+            <span class="font-semibold text-stone-900 whitespace-nowrap">£19.90</span>
+          </div>
+
+          <!-- 32 -->
+          <div class="menu-item p-4 rounded-xl bg-stone-50/80 border border-stone-100 flex items-baseline justify-between gap-4">
+            <div>
+              <h3 class="font-semibold text-stone-900"><span class="text-amber-800">32.</span> Mixed Grill</h3>
+              <p class="text-xs sm:text-sm text-stone-600">1 kofta kebab, 1 chicken shish, 1 lamb shish.</p>
+            </div>
+            <span class="font-semibold text-stone-900 whitespace-nowrap">£18</span>
+          </div>
+
+          <!-- 33 -->
+          <div class="menu-item p-4 rounded-xl bg-stone-50/80 border border-stone-100 flex items-baseline justify-between gap-4 md:col-span-2">
+            <div>
+              <h3 class="font-semibold text-stone-900"><span class="text-amber-800">33.</span> Barbecue Fish</h3>
+            </div>
+            <span class="font-semibold text-stone-900 whitespace-nowrap">£49.90</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. FAMILY PLATTERS -->
+    <section id="family-platters" class="menu-section scroll-mt-24 bg-white rounded-2xl border border-stone-200/90 shadow-sm overflow-hidden">
+      <div class="bg-stone-900 text-white px-5 sm:px-7 py-4 sm:py-5 flex flex-wrap items-center justify-between gap-2">
+        <div>
+          <h2 class="font-editorial text-2xl sm:text-3xl font-bold tracking-tight">FAMILY PLATTERS</h2>
+          <p class="text-xs sm:text-sm text-stone-300 mt-1">All platters are served with salad, chips and rice; bread is included with platters 2 and 3.</p>
+        </div>
+        <span class="text-xs font-medium uppercase tracking-wider px-3 py-1 rounded-full bg-amber-500/20 text-amber-300 border border-amber-400/30">
+          #34 – #36
+        </span>
+      </div>
+
+      <div class="p-5 sm:p-7 space-y-4">
+        <!-- 34 -->
+        <div class="menu-item p-4 sm:p-5 rounded-xl bg-stone-50/80 border border-stone-100 flex flex-col sm:flex-row sm:items-start justify-between gap-3">
+          <div class="space-y-1">
+            <h3 class="font-semibold text-stone-900 text-base sm:text-lg">
+              <span class="text-amber-800">34.</span> Family Mix Grill 1 &mdash; <span class="text-amber-900 uppercase text-sm font-bold">SERVES 3-4 PEOPLE</span>
+            </h3>
+            <p class="text-xs sm:text-sm text-stone-600">Chicken shish, lamb shish, kofta, chicken wings, lamb ribs and chicken doner.</p>
+          </div>
+          <span class="font-bold text-stone-900 text-lg whitespace-nowrap">£64</span>
+        </div>
+
+        <!-- 35 -->
+        <div class="menu-item p-4 sm:p-5 rounded-xl bg-stone-50/80 border border-stone-100 flex flex-col sm:flex-row sm:items-start justify-between gap-3">
+          <div class="space-y-1">
+            <h3 class="font-semibold text-stone-900 text-base sm:text-lg">
+              <span class="text-amber-800">35.</span> Family Mix Grill 2 &mdash; <span class="text-amber-900 uppercase text-sm font-bold">SERVES 4-5 PEOPLE</span>
+            </h3>
+            <p class="text-xs sm:text-sm text-stone-600">Chicken shish, kofta, lamb shish, lamb ribs, wings, chicken and lamb doner.</p>
+          </div>
+          <span class="font-bold text-stone-900 text-lg whitespace-nowrap">£79</span>
+        </div>
+
+        <!-- 36 -->
+        <div class="menu-item p-4 sm:p-5 rounded-xl bg-stone-50/80 border border-stone-100 flex flex-col sm:flex-row sm:items-start justify-between gap-3">
+          <div class="space-y-1">
+            <h3 class="font-semibold text-stone-900 text-base sm:text-lg">
+              <span class="text-amber-800">36.</span> Family Platter 3 &mdash; <span class="text-amber-900 uppercase text-sm font-bold">SERVES 5-7 PEOPLE</span>
+            </h3>
+            <p class="text-xs sm:text-sm text-stone-600">Chicken and lamb shish, kofta, lamb chops, ribs, wings, chicken and lamb doner.</p>
+          </div>
+          <span class="font-bold text-stone-900 text-lg whitespace-nowrap">£6.50</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. BURGERS & 6. KIDS MENU (Side-by-side on desktop) -->
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+
+      <!-- BURGERS -->
+      <section id="burgers" class="menu-section scroll-mt-24 bg-white rounded-2xl border border-stone-200/90 shadow-sm overflow-hidden flex flex-col">
+        <div class="bg-stone-900 text-white px-5 sm:px-6 py-4 flex items-center justify-between gap-2">
+          <div>
+            <h2 class="font-editorial text-2xl font-bold tracking-tight">BURGERS</h2>
+            <p class="text-xs text-stone-300 mt-1">All burgers are served with chips and a can of fizzy drink.</p>
+          </div>
+          <span class="text-xs font-medium px-2.5 py-1 rounded-full bg-amber-500/20 text-amber-300 border border-amber-400/30">#37 – #39</span>
+        </div>
+
+        <div class="p-5 sm:p-6 space-y-3 flex-1">
+          <div class="menu-item p-3.5 rounded-xl bg-stone-50/80 border border-stone-100 flex items-baseline justify-between gap-4">
+            <span class="font-medium text-stone-900"><strong class="text-amber-800">37.</strong> Chicken Burger</span>
+            <span class="font-semibold text-stone-900 whitespace-nowrap">£7.50</span>
+          </div>
+          <div class="menu-item p-3.5 rounded-xl bg-stone-50/80 border border-stone-100 flex items-baseline justify-between gap-4">
+            <span class="font-medium text-stone-900"><strong class="text-amber-800">38.</strong> Cheeseburger</span>
+            <span class="font-semibold text-stone-900 whitespace-nowrap">£8.50</span>
+          </div>
+          <div class="menu-item p-3.5 rounded-xl bg-stone-50/80 border border-stone-100 flex items-baseline justify-between gap-4">
+            <span class="font-medium text-stone-900"><strong class="text-amber-800">39.</strong> DUNYA Burger</span>
+            <span class="font-semibold text-stone-900 whitespace-nowrap">£7</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- KIDS MENU -->
+      <section id="kids-menu" class="menu-section scroll-mt-24 bg-white rounded-2xl border border-stone-200/90 shadow-sm overflow-hidden flex flex-col">
+        <div class="bg-stone-900 text-white px-5 sm:px-6 py-4 flex items-center justify-between gap-2">
+          <div>
+            <h2 class="font-editorial text-2xl font-bold tracking-tight">KIDS MENU</h2>
+            <p class="text-xs text-stone-300 mt-1">All kids' meals include chips and a kids' drink (not a fizzy drink).</p>
+          </div>
+          <span class="text-xs font-medium px-2.5 py-1 rounded-full bg-amber-500/20 text-amber-300 border border-amber-400/30">#40 – #45</span>
+        </div>
+
+        <div class="p-5 sm:p-6 space-y-3 flex-1">
+          <div class="menu-item p-3.5 rounded-xl bg-stone-50/80 border border-stone-100 flex items-baseline justify-between gap-4">
+            <span class="font-medium text-stone-900"><strong class="text-amber-800">40.</strong> Kids Cheese Burger Meal</span>
+            <span class="font-semibold text-stone-900 whitespace-nowrap">7</span>
+          </div>
+          <div class="menu-item p-3.5 rounded-xl bg-stone-50/80 border border-stone-100 flex items-baseline justify-between gap-4">
+            <span class="font-medium text-stone-900"><strong class="text-amber-800">41.</strong> Kids Chicken Burger Meal</span>
+            <span class="font-semibold text-stone-900 whitespace-nowrap">£7</span>
+          </div>
+          <div class="menu-item p-3.5 rounded-xl bg-stone-50/80 border border-stone-100 flex items-baseline justify-between gap-4">
+            <span class="font-medium text-stone-900"><strong class="text-amber-800">42.</strong> Kids Chicken Nuggets (6 pieces)</span>
+            <span class="font-semibold text-stone-900 whitespace-nowrap">£7</span>
+          </div>
+          <div class="menu-item p-3.5 rounded-xl bg-stone-50/80 border border-stone-100 flex items-baseline justify-between gap-4">
+            <span class="font-medium text-stone-900"><strong class="text-amber-800">43.</strong> Kids Chicken Strips (5 pieces)</span>
+            <span class="font-semibold text-stone-900 whitespace-nowrap">£7</span>
+          </div>
+          <div class="menu-item p-3.5 rounded-xl bg-stone-50/80 border border-stone-100 flex items-baseline justify-between gap-4">
+            <span class="font-medium text-stone-900"><strong class="text-amber-800">44.</strong> Kids Chicken Popcorn Meal</span>
+            <span class="font-semibold text-stone-900 whitespace-nowrap">£8</span>
+          </div>
+          <div class="menu-item p-3.5 rounded-xl bg-stone-50/80 border border-stone-100 flex flex-col gap-1">
+            <div class="flex items-baseline justify-between gap-4">
+              <span class="font-medium text-stone-900"><strong class="text-amber-800">45.</strong> Kids Pizza Meal</span>
+              <span class="font-semibold text-stone-900 whitespace-nowrap">£2.50</span>
+            </div>
+            <p class="text-xs text-stone-600">Kids Pizza Meal: Small Margherita pizza with one extra topping of your choice, included.</p>
+          </div>
+        </div>
+      </section>
+
+    </div>
+
+    <!-- 7. SIDES & EXTRAS & 8. DRINKS -->
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+
+      <!-- SIDES & EXTRAS -->
+      <section id="sides-extras" class="lg:col-span-7 menu-section scroll-mt-24 bg-white rounded-2xl border border-stone-200/90 shadow-sm overflow-hidden">
+        <div class="bg-stone-900 text-white px-5 sm:px-6 py-4 flex items-center justify-between gap-2">
+          <h2 class="font-editorial text-2xl font-bold tracking-tight">SIDES &amp; EXTRAS</h2>
+          <span class="text-xs font-medium px-2.5 py-1 rounded-full bg-amber-500/20 text-amber-300 border border-amber-400/30">#46 – #54</span>
+        </div>
+
+        <div class="p-5 sm:p-6 grid grid-cols-1 sm:grid-cols-2 gap-3">
+          <div class="menu-item p-3.5 rounded-xl bg-stone-50/80 border border-stone-100 flex items-baseline justify-between gap-3">
+            <span class="font-medium text-stone-900"><strong class="text-amber-800">46.</strong> Portion of Chips</span>
+            <span class="font-semibold text-stone-900 whitespace-nowrap">£3</span>
+          </div>
+          <div class="menu-item p-3.5 rounded-xl bg-stone-50/80 border border-stone-100 flex items-baseline justify-between gap-3">
+            <span class="font-medium text-stone-900"><strong class="text-amber-800">47.</strong> Portion of Rice</span>
+            <span class="font-semibold text-stone-900 whitespace-nowrap">£5</span>
+          </div>
+          <div class="menu-item p-3.5 rounded-xl bg-stone-50/80 border border-stone-100 flex items-baseline justify-between gap-3">
+            <span class="font-medium text-stone-900"><strong class="text-amber-800">48.</strong> Salad with Hummus</span>
+            <span class="font-semibold text-stone-900 whitespace-nowrap">3</span>
+          </div>
+          <div class="menu-item p-3.5 rounded-xl bg-stone-50/80 border border-stone-100 flex items-baseline justify-between gap-3">
+            <span class="font-medium text-stone-900"><strong class="text-amber-800">49.</strong> Portion of Hummus</span>
+            <span class="font-semibold text-stone-900 whitespace-nowrap">£1</span>
+          </div>
+          <div class="menu-item p-3.5 rounded-xl bg-stone-50/80 border border-stone-100 flex items-baseline justify-between gap-3">
+            <span class="font-medium text-stone-900"><strong class="text-amber-800">50.</strong> Naan Bread</span>
+            <span class="font-semibold text-stone-900 whitespace-nowrap">£0.50</span>
+          </div>
+          <div class="menu-item p-3.5 rounded-xl bg-stone-50/80 border border-stone-100 flex items-baseline justify-between gap-3">
+            <span class="font-medium text-stone-900"><strong class="text-amber-800">51.</strong> Garlic Sauce</span>
+            <span class="font-semibold text-stone-900 whitespace-nowrap">£0.50</span>
+          </div>
+          <div class="menu-item p-3.5 rounded-xl bg-stone-50/80 border border-stone-100 flex items-baseline justify-between gap-3">
+            <span class="font-medium text-stone-900"><strong class="text-amber-800">52.</strong> Chilli Sauce</span>
+            <span class="font-semibold text-stone-900 whitespace-nowrap">£3.50</span>
+          </div>
+          <div class="menu-item p-3.5 rounded-xl bg-stone-50/80 border border-stone-100 flex items-baseline justify-between gap-3">
+            <span class="font-medium text-stone-900"><strong class="text-amber-800">53.</strong> Garlic Bread</span>
+            <span class="font-semibold text-stone-900 whitespace-nowrap">£4</span>
+          </div>
+          <div class="menu-item p-3.5 rounded-xl bg-stone-50/80 border border-stone-100 flex items-baseline justify-between gap-3 sm:col-span-2">
+            <span class="font-medium text-stone-900"><strong class="text-amber-800">54.</strong> Cheesy Chips</span>
+            <span class="font-semibold text-stone-900 whitespace-nowrap">1.50</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- DRINKS -->
+      <section id="drinks" class="lg:col-span-5 menu-section scroll-mt-24 bg-white rounded-2xl border border-stone-200/90 shadow-sm overflow-hidden flex flex-col">
+        <div class="bg-stone-900 text-white px-5 sm:px-6 py-4 flex items-center justify-between gap-2">
+          <h2 class="font-editorial text-2xl font-bold tracking-tight">DRINKS</h2>
+          <span class="text-xs font-medium px-2.5 py-1 rounded-full bg-amber-500/20 text-amber-300 border border-amber-400/30">#55 – #56</span>
+        </div>
+
+        <div class="p-5 sm:p-6 space-y-4 flex-1 flex flex-col justify-between">
+          <div class="space-y-3">
+            <div class="menu-item p-3.5 rounded-xl bg-stone-50/80 border border-stone-100 flex items-baseline justify-between gap-3">
+              <span class="font-medium text-stone-900"><strong class="text-amber-800">55.</strong> Tea</span>
+              <span class="font-semibold text-stone-900 whitespace-nowrap">£1.50</span>
+            </div>
+            <div class="menu-item p-3.5 rounded-xl bg-stone-50/80 border border-stone-100 flex items-baseline justify-between gap-3">
+              <span class="font-medium text-stone-900"><strong class="text-amber-800">56.</strong> Can of Fizzy Drink</span>
+              <span class="font-semibold text-stone-900 whitespace-nowrap">£1.50</span>
+            </div>
+          </div>
+
+          <!-- Drink Labels from PDF -->
+          <div class="menu-item pt-4 border-t border-stone-200">
+            <p class="text-xs uppercase tracking-wider font-semibold text-stone-500 mb-2.5">Soft Drinks</p>
+            <div class="flex flex-wrap gap-2">
+              <span class="px-3.5 py-1.5 rounded-lg bg-stone-900 text-white text-xs font-bold tracking-wide">Diet</span>
+              <span class="px-3.5 py-1.5 rounded-lg bg-red-700 text-white text-xs font-bold tracking-wide">Coke</span>
+              <span class="px-3.5 py-1.5 rounded-lg bg-orange-500 text-white text-xs font-bold tracking-wide">FANTA</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </div>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-stone-950 text-stone-400 border-t border-stone-800 py-8 px-4 text-center text-xs sm:text-sm">
+    <div class="max-w-6xl mx-auto space-y-1">
+      <p class="font-editorial text-white text-base font-semibold">DUNYA</p>
+      <p>Complete menu reproduced faithfully from A4 CARD PRINTS X 10.pdf</p>
+    </div>
+  </footer>
+
+  <!-- Interactive Filter Script with Error Handling -->
+  <script>
+    (function () {
+      try {
+        const searchInput = document.getElementById('menuSearch');
+        const clearBtn = document.getElementById('clearSearch');
+        const noResultsBox = document.getElementById('noResultsBox');
+        const items = Array.from(document.querySelectorAll('.menu-item'));
+        const sections = Array.from(document.querySelectorAll('.menu-section'));
+
+        if (!searchInput || !clearBtn || !noResultsBox) return;
+
+        function filterMenu() {
+          const query = searchInput.value.trim().toLowerCase();
+          clearBtn.classList.toggle('hidden', query.length === 0);
+
+          let totalVisible = 0;
+
+          items.forEach((item) => {
+            const text = item.textContent.toLowerCase();
+            const matches = query === '' || text.includes(query);
+            item.classList.toggle('hidden', !matches);
+            if (matches) totalVisible++;
+          });
+
+          // Hide empty sections when filtering
+          sections.forEach((section) => {
+            const visibleInSection = section.querySelectorAll('.menu-item:not(.hidden)').length;
+            section.classList.toggle('hidden', visibleInSection === 0);
+          });
+
+          noResultsBox.classList.toggle('hidden', totalVisible > 0);
+        }
+
+        searchInput.addEventListener('input', filterMenu);
+        clearBtn.addEventListener('click', function () {
+          searchInput.value = '';
+          filterMenu();
+          searchInput.focus();
+        });
+      } catch (err) {
+        console.error('Menu filter initialization error:', err);
+      }
+    })();
+  </script>
+
+</body>
+</html>
