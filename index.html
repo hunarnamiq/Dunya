@@ -40,7 +40,7 @@
           </span>
           <div class="leading-tight">
             <span class="font-editorial font-bold text-lg sm:text-xl tracking-wide text-white group-hover:text-amber-400 transition-colors">DUNYA</span>
-            <span class="hidden md:block text-[10px] uppercase tracking-widest text-amber-400/90">Turkish style</span>
+            <span class="hidden md:block text-[10px] uppercase tracking-widest text-amber-400/90">Turkish Cuisine</span>
           </div>
         </a>
 
@@ -832,7 +832,7 @@
   <footer class="bg-stone-950 text-stone-400 border-t border-stone-800 py-8 px-4 text-center text-xs sm:text-sm">
     <div class="max-w-6xl mx-auto space-y-1">
       <p class="font-editorial text-white text-base font-semibold">DUNYA</p>
-      <p>Bon appétit</p>
+      <p>bon appétit</p>
     </div>
   </footer>
 
@@ -1246,12 +1246,7 @@
         `;
       }
 
-      /**
-       * Converts an SVG string to a PNG Blob via an offscreen HTML5 Canvas
-       * so users can save realistic .png images directly into their root folder
-       * alongside index.html.
-       */
-      // Render realistic text-driven artwork beside every menu item
+      // Render root-folder .png image beside every menu item with automatic SVG fallback
       const thumbContainers = Array.from(document.querySelectorAll('[data-item-thumb]'));
 
       thumbContainers.forEach((container) => {
@@ -1261,7 +1256,22 @@
         // Pull surrounding menu item text so ingredients/toppings match the text
         const parentItem = container.closest('.menu-item');
         const itemText = parentItem ? parentItem.textContent.trim() : key;
-        container.innerHTML = buildRealisticItemSVG(key, itemText);
+        const fallbackSvg = buildRealisticItemSVG(key, itemText);
+        const fallbackDataUrl = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(fallbackSvg);
+
+        const img = document.createElement('img');
+        img.src = `./${key}.png`;
+        img.alt = itemText;
+        img.loading = 'lazy';
+        img.className = 'w-full h-full object-cover block';
+        img.onerror = function () {
+          // If ./<key>.png is not yet placed next to index.html, show the realistic SVG artwork
+          this.onerror = null;
+          this.src = fallbackDataUrl;
+        };
+
+        container.innerHTML = '';
+        container.appendChild(img);
       });
 
       // Sort numbered menu items numerically within each section while keeping sections intact
