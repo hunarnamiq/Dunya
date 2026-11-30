@@ -32,58 +32,32 @@
 
   <!-- Top Navigation & Category Quick Jump Bar -->
   <header class="sticky top-0 z-30 bg-stone-950/95 backdrop-blur border-b border-amber-500/20 text-stone-100 shadow-lg">
-    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between py-3 sm:py-4 gap-2">
-        <div class="flex items-center justify-between">
-          <a href="#" class="flex items-center gap-3 group">
-            <span class="inline-flex items-center justify-center w-9 h-9 rounded-lg bg-amber-600 text-white font-editorial font-bold text-lg shadow-inner">
-              D
-            </span>
-            <div>
-              <span class="font-editorial font-bold text-xl tracking-wide text-white group-hover:text-amber-400 transition-colors">DUNYA</span>
-              <span class="block text-[11px] uppercase tracking-widest text-amber-400/90">Complete Menu</span>
-            </div>
-          </a>
-          <span class="sm:hidden text-xs px-2.5 py-1 rounded-full bg-stone-800 text-amber-300 border border-amber-500/30">
-            Items #1 – #56
+    <div class="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between py-2.5 sm:py-3 gap-2">
+        <a href="#" class="flex items-center gap-2.5 group shrink-0">
+          <span class="inline-flex items-center justify-center w-8 h-8 sm:w-9 sm:h-9 rounded-lg bg-amber-600 text-white font-editorial font-bold text-base sm:text-lg shadow-inner">
+            D
           </span>
-        </div>
+          <div class="leading-tight">
+            <span class="font-editorial font-bold text-lg sm:text-xl tracking-wide text-white group-hover:text-amber-400 transition-colors">DUNYA</span>
+            <span class="hidden md:block text-[10px] uppercase tracking-widest text-amber-400/90">Complete Menu</span>
+          </div>
+        </a>
 
-        <!-- Category Navigation Pills -->
-        <nav aria-label="Menu Categories" class="flex items-center gap-1.5 sm:gap-2 overflow-x-auto pb-1 sm:pb-0 text-xs sm:text-sm">
-          <a href="#wraps-shawarma" class="px-3 py-1.5 rounded-full bg-stone-800 hover:bg-amber-600 text-stone-200 hover:text-white whitespace-nowrap transition-colors">Wraps &amp; Shawarma</a>
-          <a href="#pizzas" class="px-3 py-1.5 rounded-full bg-stone-800 hover:bg-amber-600 text-stone-200 hover:text-white whitespace-nowrap transition-colors">Pizzas</a>
-          <a href="#charcoal-grill" class="px-3 py-1.5 rounded-full bg-stone-800 hover:bg-amber-600 text-stone-200 hover:text-white whitespace-nowrap transition-colors">Charcoal Grill</a>
-          <a href="#family-platters" class="px-3 py-1.5 rounded-full bg-stone-800 hover:bg-amber-600 text-stone-200 hover:text-white whitespace-nowrap transition-colors">Family Platters</a>
-          <a href="#burgers" class="px-3 py-1.5 rounded-full bg-stone-800 hover:bg-amber-600 text-stone-200 hover:text-white whitespace-nowrap transition-colors">Burgers</a>
-          <a href="#kids-menu" class="px-3 py-1.5 rounded-full bg-stone-800 hover:bg-amber-600 text-stone-200 hover:text-white whitespace-nowrap transition-colors">Kids Menu</a>
-          <a href="#sides-extras" class="px-3 py-1.5 rounded-full bg-stone-800 hover:bg-amber-600 text-stone-200 hover:text-white whitespace-nowrap transition-colors">Sides &amp; Extras</a>
-          <a href="#drinks" class="px-3 py-1.5 rounded-full bg-stone-800 hover:bg-amber-600 text-stone-200 hover:text-white whitespace-nowrap transition-colors">Drinks</a>
+        <!-- Single-Line Category Navigation Links (no horizontal scroll) -->
+        <nav aria-label="Menu Categories" class="flex flex-wrap items-center justify-end gap-1 lg:gap-1.5 text-[11px] sm:text-xs lg:text-sm">
+          <a href="#wraps-shawarma" class="px-2 sm:px-2.5 py-1 rounded-full bg-stone-800 hover:bg-amber-600 text-stone-200 hover:text-white whitespace-nowrap transition-colors">Wraps &amp; Shawarma</a>
+          <a href="#pizzas" class="px-2 sm:px-2.5 py-1 rounded-full bg-stone-800 hover:bg-amber-600 text-stone-200 hover:text-white whitespace-nowrap transition-colors">Pizzas</a>
+          <a href="#charcoal-grill" class="px-2 sm:px-2.5 py-1 rounded-full bg-stone-800 hover:bg-amber-600 text-stone-200 hover:text-white whitespace-nowrap transition-colors">Charcoal Grill</a>
+          <a href="#family-platters" class="px-2 sm:px-2.5 py-1 rounded-full bg-stone-800 hover:bg-amber-600 text-stone-200 hover:text-white whitespace-nowrap transition-colors">Family Platters</a>
+          <a href="#burgers" class="px-2 sm:px-2.5 py-1 rounded-full bg-stone-800 hover:bg-amber-600 text-stone-200 hover:text-white whitespace-nowrap transition-colors">Burgers</a>
+          <a href="#kids-menu" class="px-2 sm:px-2.5 py-1 rounded-full bg-stone-800 hover:bg-amber-600 text-stone-200 hover:text-white whitespace-nowrap transition-colors">Kids Menu</a>
+          <a href="#sides-extras" class="px-2 sm:px-2.5 py-1 rounded-full bg-stone-800 hover:bg-amber-600 text-stone-200 hover:text-white whitespace-nowrap transition-colors">Sides &amp; Extras</a>
+          <a href="#drinks" class="px-2 sm:px-2.5 py-1 rounded-full bg-stone-800 hover:bg-amber-600 text-stone-200 hover:text-white whitespace-nowrap transition-colors">Drinks</a>
         </nav>
-
-        <!-- Download All Images Button for GitHub Root Folder -->
-        <button
-          id="downloadAllImagesBtn"
-          type="button"
-          title="Download all menu item images as PNG files for your root folder"
-          class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-amber-600 hover:bg-amber-500 active:bg-amber-700 text-white text-xs sm:text-sm font-semibold shadow-md transition whitespace-nowrap self-start sm:self-auto"
-        >
-          <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
-            <path stroke-linecap="round" stroke-linejoin="round" d="M4 16v2a2 2 0 002 2h12a2 2 0 002-2v-2M7 10l5 5m0 0l5-5m-5 5V3" />
-          </svg>
-          <span>Download All Images</span>
-        </button>
       </div>
     </div>
   </header>
-
-  <!-- Non-blocking status notification banner (replaces alert/confirm) -->
-  <div id="downloadStatusBanner" class="hidden max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 pt-4">
-    <div class="rounded-xl bg-amber-950 text-amber-100 border border-amber-500/40 px-4 py-3 text-xs sm:text-sm flex items-center justify-between gap-3 shadow">
-      <span id="downloadStatusText">Preparing images...</span>
-      <button id="closeStatusBanner" type="button" class="text-amber-300 hover:text-white font-semibold px-2 py-0.5 rounded">✕</button>
-    </div>
-  </div>
 
   <!-- Hero Banner featuring Turkish Tea / Glass Visual from PDF -->
   <section class="relative bg-stone-900 text-white overflow-hidden border-b border-stone-200">
@@ -117,16 +91,6 @@
                 Clear
               </button>
             </div>
-            <button
-              id="heroDownloadBtn"
-              type="button"
-              class="inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-amber-600 hover:bg-amber-500 text-white text-sm font-semibold shadow transition whitespace-nowrap"
-            >
-              <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
-                <path stroke-linecap="round" stroke-linejoin="round" d="M4 16v2a2 2 0 002 2h12a2 2 0 002-2v-2M7 10l5 5m0 0l5-5m-5 5V3" />
-              </svg>
-              <span>Download All PNGs</span>
-            </button>
           </div>
         </div>
 
@@ -1302,69 +1266,8 @@
        * so users can save realistic .png images directly into their root folder
        * alongside index.html.
        */
-      function svgToPngBlob(svgString, size) {
-        return new Promise((resolve, reject) => {
-          try {
-            const img = new Image();
-            const svgBlob = new Blob([svgString], { type: 'image/svg+xml;charset=utf-8' });
-            const url = URL.createObjectURL(svgBlob);
-
-            img.onload = function () {
-              try {
-                const canvas = document.createElement('canvas');
-                canvas.width = size;
-                canvas.height = size;
-                const ctx = canvas.getContext('2d');
-                ctx.drawImage(img, 0, 0, size, size);
-                canvas.toBlob(function (blob) {
-                  URL.revokeObjectURL(url);
-                  if (blob) {
-                    resolve(blob);
-                  } else {
-                    reject(new Error('Failed to export PNG blob'));
-                  }
-                }, 'image/png');
-              } catch (canvasErr) {
-                URL.revokeObjectURL(url);
-                reject(canvasErr);
-              }
-            };
-
-            img.onerror = function (err) {
-              URL.revokeObjectURL(url);
-              reject(err);
-            };
-
-            img.src = url;
-          } catch (err) {
-            reject(err);
-          }
-        });
-      }
-
-      function triggerBlobDownload(blob, filename) {
-        const downloadUrl = URL.createObjectURL(blob);
-        const link = document.createElement('a');
-        link.href = downloadUrl;
-        link.download = filename;
-        document.body.appendChild(link);
-        link.click();
-        document.body.removeChild(link);
-        setTimeout(() => URL.revokeObjectURL(downloadUrl), 1500);
-      }
-
-      function showStatusMessage(message) {
-        const banner = document.getElementById('downloadStatusBanner');
-        const textEl = document.getElementById('downloadStatusText');
-        if (banner && textEl) {
-          textEl.textContent = message;
-          banner.classList.remove('hidden');
-        }
-      }
-
       // Render realistic text-driven artwork beside every menu item
       const thumbContainers = Array.from(document.querySelectorAll('[data-item-thumb]'));
-      const uniqueArtMap = new Map();
 
       thumbContainers.forEach((container) => {
         const key = container.getAttribute('data-item-thumb');
@@ -1373,44 +1276,8 @@
         // Pull surrounding menu item text so ingredients/toppings match the text
         const parentItem = container.closest('.menu-item');
         const itemText = parentItem ? parentItem.textContent.trim() : key;
-        const svgMarkup = buildRealisticItemSVG(key, itemText);
-        container.innerHTML = svgMarkup;
-
-        if (!uniqueArtMap.has(key)) {
-          uniqueArtMap.set(key, svgMarkup);
-        }
+        container.innerHTML = buildRealisticItemSVG(key, itemText);
       });
-
-      // Download all realistic PNG images for the root folder
-      async function downloadAllImages() {
-        try {
-          const entries = Array.from(uniqueArtMap.entries());
-          showStatusMessage(`Downloading ${entries.length} realistic menu PNGs — place them in the same root folder as index.html...`);
-          for (let i = 0; i < entries.length; i++) {
-            const [key, svg] = entries[i];
-            const pngBlob = await svgToPngBlob(svg, 240);
-            triggerBlobDownload(pngBlob, `${key}.png`);
-            await new Promise((r) => setTimeout(r, 110));
-          }
-          showStatusMessage(`Done! ${entries.length} realistic PNG images downloaded. Move them into your root folder alongside index.html.`);
-        } catch (err) {
-          console.error('Error downloading images:', err);
-          showStatusMessage('Could not finish exporting all images in this browser context.');
-        }
-      }
-
-      const headerBtn = document.getElementById('downloadAllImagesBtn');
-      const heroBtn = document.getElementById('heroDownloadBtn');
-      const closeBannerBtn = document.getElementById('closeStatusBanner');
-
-      if (headerBtn) headerBtn.addEventListener('click', downloadAllImages);
-      if (heroBtn) heroBtn.addEventListener('click', downloadAllImages);
-      if (closeBannerBtn) {
-        closeBannerBtn.addEventListener('click', function () {
-          const banner = document.getElementById('downloadStatusBanner');
-          if (banner) banner.classList.add('hidden');
-        });
-      }
 
       // Menu search / filter logic
       const searchInput = document.getElementById('menuSearch');
